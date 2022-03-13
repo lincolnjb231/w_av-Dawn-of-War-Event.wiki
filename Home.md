@@ -3,7 +3,7 @@
 Use the links below to get around, or use the chapters on the right.
 
 **Crafting Recipes:**
--*Handheld Guns*
+- *Handheld Guns*
 * [AK-47](https://github.com/Discgolftaco231/Warfare-SMP/wiki#ak-47)
 * [M249](https://github.com/Discgolftaco231/Warfare-SMP/wiki#m249)
 * [Minigun](https://github.com/Discgolftaco231/Warfare-SMP/wiki#minigun)
