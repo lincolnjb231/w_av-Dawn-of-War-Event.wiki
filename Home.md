@@ -32,6 +32,7 @@ Use the links below to get around, or use the chapters on the right.
 * [Explosive Bullet](https://github.com/Discgolftaco231/Warfare-SMP/wiki#explosive-bullet)
 * [Empty Shell](https://github.com/Discgolftaco231/Warfare-SMP/wiki#empty-shell)
 * [Normal Shell](https://github.com/Discgolftaco231/Warfare-SMP/wiki#normal-shell)
+* [Hyper Shell](https://github.com/Discgolftaco231/Warfare-SMP/wiki#hyper-shell)
 * [Incendiary Shell](https://github.com/Discgolftaco231/Warfare-SMP/wiki#incendiary-shell)
 * [Gas Shell](https://github.com/Discgolftaco231/Warfare-SMP/wiki#gas-shell)
 
@@ -119,5 +120,16 @@ Use the links below to get around, or use the chapters on the right.
 ![Gas-Shell](https://user-images.githubusercontent.com/83316359/158079045-67a10e86-61c6-4f9e-98da-fb8625f1a89e.png)<br/>
 *shapeless recipe*
 
-##Armor:
-###
+## Armor:
+### Combat Helmet:
+*"Unbreakable"*<br/>
+![Combat-Helmet](https://user-images.githubusercontent.com/83316359/158079134-09311f5b-e7bf-4901-9877-2e300385326f.png)
+### Combat Vest:
+*"Unbreakable"*<br/>
+![Combat-Chestplate](https://user-images.githubusercontent.com/83316359/158079138-7202630c-3769-4142-a3b9-639987f25923.png)
+### Combat Pants:
+*"Unbreakable"*<br/>
+![Combat-Leggings](https://user-images.githubusercontent.com/83316359/158079140-4f3a69c2-b38e-45b4-8fee-e26c69d5f6fe.png)
+### Combat Boots:
+*"Unbreakable"*<br/>
+![Combat-Boots](https://user-images.githubusercontent.com/83316359/158079141-efe37667-075d-4f89-9b0e-42588fc63ba2.png)
