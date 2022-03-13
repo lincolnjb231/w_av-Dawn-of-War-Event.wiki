@@ -34,7 +34,13 @@ Use the links below to get around, or use the chapters on the right.
 * [Normal Shell](https://github.com/Discgolftaco231/Warfare-SMP/wiki#normal-shell)
 * [Hyper Shell](https://github.com/Discgolftaco231/Warfare-SMP/wiki#hyper-shell)
 * [Incendiary Shell](https://github.com/Discgolftaco231/Warfare-SMP/wiki#incendiary-shell)
-* [Gas Shell](https://github.com/Discgolftaco231/Warfare-SMP/wiki#gas-shell)
+* [Gas Shell](https://github.com/Discgolftaco231/Warfare-SMP/wiki#gas-shell)<br/>
+
+*Armor*
+* [Combat Helmet](https://github.com/Discgolftaco231/Warfare-SMP/wiki#combat-helmet)
+* [Combat Vest](https://github.com/Discgolftaco231/Warfare-SMP/wiki#combat-vest)
+* [Combat Pants](https://github.com/Discgolftaco231/Warfare-SMP/wiki#combat-pants)
+* [Combat Boots](https://github.com/Discgolftaco231/Warfare-SMP/wiki#combat-boots)
 
 # Crafting Recipes:
 ## Handheld Guns:
