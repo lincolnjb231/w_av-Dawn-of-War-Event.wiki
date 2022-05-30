@@ -17,7 +17,9 @@ Use the links below to get around, or use the chapters on the right.
 
 *Handheld Explosives*
 * [Grenade](https://github.com/Discgolftaco231/Warfare-SMP/wiki#grenade)
-* [Flashbang](https://github.com/Discgolftaco231/Warfare-SMP/wiki#flashbang)<br/>
+* [Flashbang](https://github.com/Discgolftaco231/Warfare-SMP/wiki#flashbang)
+* [Smoke Grenade](https://github.com/Discgolftaco231/Warfare-SMP/wiki#smoke-grenade)
+* [Flare gun](https://github.com/Discgolftaco231/Warfare-SMP/wiki#flare-gun)<br/>
 
 *Ground Support*
 * [Artillery Cannon](https://github.com/Discgolftaco231/Warfare-SMP/wiki#artillery-cannon)<br/>
@@ -89,6 +91,14 @@ Use the links below to get around, or use the chapters on the right.
 ### Flashbang:
 *"Disorientates the target upon detonation."*<br/>
 ![Flashbang](https://user-images.githubusercontent.com/83316359/158078713-afb5f047-3481-4638-8c2e-e3597aba96f5.png)<br/>
+[Back to Top](https://github.com/Discgolftaco231/Warfare-SMP/wiki#welcome-to-the-warfare-smp-wiki)
+### Smoke Grenade:
+*"Fires a smoke canister."*<br/>
+<br/>
+[Back to Top](https://github.com/Discgolftaco231/Warfare-SMP/wiki#welcome-to-the-warfare-smp-wiki)
+### Flare Gun:
+*"Fires a single flare."*<br/>
+<br/>
 [Back to Top](https://github.com/Discgolftaco231/Warfare-SMP/wiki#welcome-to-the-warfare-smp-wiki)
 
 ## Ground Support:
