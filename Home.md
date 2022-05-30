@@ -94,11 +94,11 @@ Use the links below to get around, or use the chapters on the right.
 [Back to Top](https://github.com/Discgolftaco231/Warfare-SMP/wiki#welcome-to-the-warfare-smp-wiki)
 ### Smoke Grenade:
 *"Fires a smoke canister."*<br/>
-<br/>
+![Smoke-Grenade](https://user-images.githubusercontent.com/83316359/171060827-3ccdb64b-7f19-43e8-8393-1bf79df626c4.png)<br/>
 [Back to Top](https://github.com/Discgolftaco231/Warfare-SMP/wiki#welcome-to-the-warfare-smp-wiki)
 ### Flare Gun:
 *"Fires a single flare."*<br/>
-<br/>
+![Flare Gun](https://user-images.githubusercontent.com/83316359/171060855-f7fa3991-57b8-4c48-b015-f485cc8377ef.png)<br/>
 [Back to Top](https://github.com/Discgolftaco231/Warfare-SMP/wiki#welcome-to-the-warfare-smp-wiki)
 
 ## Ground Support:
