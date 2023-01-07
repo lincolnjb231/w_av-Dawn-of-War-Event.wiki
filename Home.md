@@ -1,4 +1,4 @@
-# Welcome to the Warfare SMP wiki!
+# Welcome to the War Civilization wiki!
 
 Use the links below to get around, or use the chapters on the right.
 
