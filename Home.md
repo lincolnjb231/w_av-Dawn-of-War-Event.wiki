@@ -123,12 +123,12 @@ Use the links below to get around, or use the chapters on the right.
 
 ## Ammo:
 ### Normal Bullet:
-*"Used with most un-explosive weapons."*<br/>
+*"Used with all non-explosive weapons."*<br/>
 ![Normal-Bullet](https://user-images.githubusercontent.com/83316359/158078863-608dca6c-434c-4d2c-aea0-5c07ed0fe0ee.png)<br/>
 *shapeless recipe*
 [Back to Top](https://github.com/Discgolftaco231/w_av-Dawn-of-War-Event/wiki#welcome-to-the-dawn-of-war-wiki)
 ### Explosive Bullet:
-*"Used with most explosive weapons."*<br/>
+*"Used with all explosive weapons."*<br/>
 ![Explosive-Bullet](https://user-images.githubusercontent.com/83316359/158078876-db950102-d01a-47b5-b0e2-26c063f0f82e.png)<br/>
 *shapeless recipe*
 [Back to Top](https://github.com/Discgolftaco231/w_av-Dawn-of-War-Event/wiki#welcome-to-the-dawn-of-war-wiki)
