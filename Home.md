@@ -26,8 +26,8 @@ Use the links below to get around, or use the chapters on the right.
 
 *Air Support*
 * [Harrier Strike](https://github.com/Discgolftaco231/w_av-Dawn-of-War-Event/wiki#harrier-strike)
-* NON-OBTAINABLE: [Shaurya GTG Missile](https://github.com/Discgolftaco231/w_av-Dawn-of-War-Event/wiki#shaurya-gtg-missile)
-* NON-OBTAINABLE: [BGM-71 TOW GTG Missile](https://github.com/Discgolftaco231/w_av-Dawn-of-War-Event/wiki#bgm-71-tow-gtg-missile)<br/>
+* NON-OBTAINABLE: [Shaurya GTG Missile](https://github.com/Discgolftaco231/w_av-Dawn-of-War-Event/wiki#non-obtainable-shaurya-gtg-missile)
+* NON-OBTAINABLE: [BGM-71 TOW GTG Missile](https://github.com/Discgolftaco231/w_av-Dawn-of-War-Event/wiki#non-obtainable-bgm-71-tow-gtg-missile)<br/>
 
 *Ammo*
 * [Normal Bullet](https://github.com/Discgolftaco231/w_av-Dawn-of-War-Event/wiki#normal-bullet)
