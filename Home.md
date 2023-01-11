@@ -26,8 +26,8 @@ Use the links below to get around, or use the chapters on the right.
 
 *Air Support*
 * [Harrier Strike](https://github.com/Discgolftaco231/w_av-Dawn-of-War-Event/wiki#harrier-strike)
-* [Shaurya GTG Missile](https://github.com/Discgolftaco231/w_av-Dawn-of-War-Event/wiki#shaurya-gtg-missile)
-* [BGM-71 TOW GTG Missile](https://github.com/Discgolftaco231/w_av-Dawn-of-War-Event/wiki#bgm-71-tow-gtg-missile)<br/>
+* NON-OBTAINABLE: [Shaurya GTG Missile](https://github.com/Discgolftaco231/w_av-Dawn-of-War-Event/wiki#shaurya-gtg-missile)
+* NON-OBTAINABLE: [BGM-71 TOW GTG Missile](https://github.com/Discgolftaco231/w_av-Dawn-of-War-Event/wiki#bgm-71-tow-gtg-missile)<br/>
 
 *Ammo*
 * [Normal Bullet](https://github.com/Discgolftaco231/w_av-Dawn-of-War-Event/wiki#normal-bullet)
@@ -112,11 +112,11 @@ Use the links below to get around, or use the chapters on the right.
 *"Calls in an airstrike at the position of the thrown flare."*<br/>
 ![Harrier-Strike](https://user-images.githubusercontent.com/83316359/158078768-5158bfb9-8ef5-4fbf-b5d9-4f2113bf5ade.png)<br/>
 [Back to Top](https://github.com/Discgolftaco231/w_av-Dawn-of-War-Event/wiki#welcome-to-the-dawn-of-war-wiki)
-### Shaurya GTG Missile:
+### NON-OBTAINABLE: Shaurya GTG Missile:
 *"&6Long range explosive device. Run /fire with the desired coordinates while holding to fire the missile."*<br/>
 ![Shaurya-GTG-Missile](https://user-images.githubusercontent.com/83316359/158078800-c335df9c-fd6c-4dfe-b74c-4a8dba6ce4fb.png)<br/>
 [Back to Top](https://github.com/Discgolftaco231/w_av-Dawn-of-War-Event/wiki#welcome-to-the-dawn-of-war-wiki)
-### BGM-71 TOW GTG Missile:
+### NON-OBTAINABLE: BGM-71 TOW GTG Missile:
 *"&6Long range explosive device. Run /fire with the desired coordinates while holding to fire the missile."*<br/>
 ![BGM-71-TOW-GTG-Missile](https://user-images.githubusercontent.com/83316359/158078815-30df2c5e-0dfc-4147-8dfa-a0b802622ff7.png)<br/>
 [Back to Top](https://github.com/Discgolftaco231/w_av-Dawn-of-War-Event/wiki#welcome-to-the-dawn-of-war-wiki)
