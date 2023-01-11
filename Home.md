@@ -1,4 +1,4 @@
-# Welcome to the War Civilization wiki!
+# Welcome to the Dawn of War wiki
 
 Use the links below to get around, or use the chapters on the right.
 
